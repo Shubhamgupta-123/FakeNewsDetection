@@ -1,0 +1,21 @@
+{
+  "name": "fake-news-ml-infographic",
+  "version": "1.0.0",
+  "description": "Interactive 4K Infographic Poster for Fake News Detection using Machine Learning",
+  "main": "index.html",
+  "scripts": {
+    "dev": "lite-server"
+  },
+  "dependencies": {
+    "lite-server": "^2.6.1"
+  },
+  "keywords": [
+    "machine-learning",
+    "fake-news-detection",
+    "infographic",
+    "interactive-dashboard",
+    "4k-poster"
+  ],
+  "author": "AI Pipeline Lab",
+  "license": "MIT"
+}
